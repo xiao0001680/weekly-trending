@@ -1,4 +1,14 @@
 ﻿周起始,排名,仓库,本周Star,总Star,语言,描述
+2026-10-11,1,boykopovar/AnyPS5,21365,27214,C++,用于自动将PS5可执行文件移植到Linux和Windows的工具
+2026-10-11,2,mattpocock/skills,9179,284700,Shell,真正工程师的技能。直接来自我的.agents目录。
+2026-10-11,3,DuarteSantos8/openGym,7369,9294,JavaScript,自我托管的健身房和体重跟踪器—计划例行公事、日志锻炼（超组、热身、有氧运动）、查看哪些肌肉经过训练、疲劳或脱锻、从FitNotes/Strong/Hevy导入、密钥登录。您的数据，您的服务器。
+2026-10-11,4,tester-army/e2e,6564,8763,TypeScript,适用于网络和移动应用程序的下一代e2e测试框架。
+2026-10-11,5,heygen-com/hyperframes,4081,60412,TypeScript,编写HTML。渲染视频。专为客服代表打造。
+2026-10-11,6,thedotmack/claude-mem,4035,99315,TypeScript,每个座席跨会话的持久上下文–捕获座席在会话期间执行的所有操作，使用AI对其进行压缩，并将相关上下文注入到未来的会话中。适用于Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode等
+2026-10-11,7,earthtojake/text-to-cad,2369,19014,Python,为您的代理商提供CAD超能力。
+2026-10-11,8,pingdotgg/t3code,2367,26837,TypeScript,
+2026-10-11,9,mvschwarz/openrig,2068,6749,TypeScript,从Claude Code、Codex和Pi构建您自己的代理网络：具有角色、共享上下文和所有工作的持久团队。
+2026-10-11,10,cursor/plugins,1110,10772,TypeScript,光标插件规范和官方插件
 2026-10-04,1,debpalash/VoiceStudio,16775,52679,Python,VoiceStudio是开源、完全本地的ElevenLabs替代品--语音克隆、语音设计、视频配音、听写、转录和有声读物创作，支持646种语言。
 2026-10-04,2,vectorize-io/hindsight,14507,45162,Python,后见之明：学习的客服代表记忆
 2026-10-04,3,paperclipai/paperclip,10722,96793,TypeScript,每个人都使用的开源应用程序来管理工作中的代理
