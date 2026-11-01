@@ -1,4 +1,14 @@
 ﻿周起始,排名,仓库,本周Star,总Star,语言,描述
+2026-11-01,1,Nutlope/hallmark,12062,44038,CSS,Claude Code、Cursor和Codex的防AI倾斜设计技能。
+2026-11-01,2,pbakaus/impeccable,12031,98433,Rust,您的编码代理的设计词汇。大胆引导，通过批评和审核进行评审，在AI SLOP出货前抓住它。
+2026-11-01,3,cloudflare/security-audit-skill,11908,55465,JavaScript,用于多阶段安全审核的编码代理技能，具有经过独立验证的机器可读结果
+2026-11-01,4,YuJunZhiXue/dsh-purge,6641,14690,JavaScript,DeepSeek线束破甲：不同模型可换不同提示词 ；每个型让所有模型都能破甲号默认提示词面向国模「小码酱」。越狱—每个型号交换提示。求星收藏 ⭐ 如要二开，请查看署名要求部分
+2026-11-01,5,affaan-m/ECC,6380,294156,JavaScript,座席线束性能优化系统。Claude Code、Codex、Opencode、Cursor等的技能、本能、记忆、安全和研究优先开发。
+2026-11-01,6,obra/superpowers,5636,310143,Shell,有效的代理技能框架和软件开发方法。
+2026-11-01,7,TauricResearch/TradingAgents,5483,119103,Python,TradingAgent ：多代理LLM金融交易框架
+2026-11-01,8,Leonxlnx/taste-skill,4975,107133,JavaScript,提供编码代理品味的代理技能：艺术指导、参考图像和浏览器检查，而不是通用AI页面
+2026-11-01,9,AgriciDaniel/claude-seo,4814,25097,Python,适用于Claude Code的通用SEO技能。26个子技能+ 19个子代理，涵盖技术SEO、E-E-A-T、SCHEMA、GEO/AEO、代理就绪性（ Lighthouse Agentic Browsing、WebMCP、llms.txt ）、反向链接、本地SEO、电子商务、国际SEO、Google API和PDF/Excel报告。9个实时SEO数据的可选扩展。
+2026-11-01,10,thedotmack/claude-mem,4575,108044,TypeScript,每个座席跨会话的持久上下文–捕获座席在会话期间执行的所有操作，使用AI对其进行压缩，并将相关上下文注入到未来的会话中。适用于Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode等
 2026-10-25,1,morluto/rea,78562,379205,TypeScript,使用代理对任何内容进行反向工程，从应用行为到本机二进制文件。
 2026-10-25,2,cloudflare/security-audit-skill,12680,44781,JavaScript,用于多阶段安全审核的编码代理技能，具有经过独立验证的机器可读结果
 2026-10-25,3,stablyai/orca,9828,105031,TypeScript,ORCA是与代理团队合作的地方（例如Grok Bot、Claude Code ）。使用您自己的订阅运行任何编码代理。可在桌面、移动和远程运行时使用。
