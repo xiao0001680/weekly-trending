@@ -1,4 +1,14 @@
 ﻿周起始,排名,仓库,本周Star,总Star,语言,描述
+2026-11-08,1,pingdotgg/t3code,17100,51430,TypeScript,
+2026-11-08,2,mattpocock/skills,9664,317845,Shell,真正工程师的技能。直接来自我的.agents目录。
+2026-11-08,3,D4Vinci/Scrapling,8712,99394,Python,🕷️ 最好的Web抓取框架，可处理从单个请求到全面爬网的所有内容！不要害羞，在这里加入： https://discord.gg/EMgGbDceNQ并按照这里获取每日提示和技巧： https://x.com/Scrapling_dev
+2026-11-08,4,pbakaus/impeccable,7623,105648,Rust,您的编码代理的设计词汇。大胆引导，通过批评和审核进行评审，在AI SLOP出货前抓住它。
+2026-11-08,5,thedotmack/claude-mem,7482,114557,TypeScript,每个座席跨会话的持久上下文–捕获座席在会话期间执行的所有操作，使用AI对其进行压缩，并将相关上下文注入到未来的会话中。适用于Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode等
+2026-11-08,6,milind-soni/OpenMausBot,7077,17181,TypeScript,使用机器人可以使用的虚拟机的开源Grok机器人替代方案
+2026-11-08,7,Nutlope/hallmark,6624,50367,CSS,Claude Code、Cursor和Codex的防AI倾斜设计技能。
+2026-11-08,8,Donchitos/Claude-Code-Game-Studios,5719,36648,Shell,将Claude Code变成一个完整的游戏开发工作室--49个人工智能代理、72个工作流程技能，以及一个完整的协调系统，反映了真实的工作室层次结构。
+2026-11-08,9,Renhuai123/ziwei-doushu,4906,16755,TypeScript,紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据
+2026-11-08,10,obra/superpowers,4466,314175,Shell,有效的代理技能框架和软件开发方法。
 2026-11-01,1,Nutlope/hallmark,12062,44038,CSS,Claude Code、Cursor和Codex的防AI倾斜设计技能。
 2026-11-01,2,pbakaus/impeccable,12031,98433,Rust,您的编码代理的设计词汇。大胆引导，通过批评和审核进行评审，在AI SLOP出货前抓住它。
 2026-11-01,3,cloudflare/security-audit-skill,11908,55465,JavaScript,用于多阶段安全审核的编码代理技能，具有经过独立验证的机器可读结果
