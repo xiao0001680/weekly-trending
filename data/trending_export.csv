@@ -1,4 +1,14 @@
 ﻿周起始,排名,仓库,本周Star,总Star,语言,描述
+2026-11-15,1,meta/astryx,13660,28260,TypeScript,一个完全可定制且支持代理的开源设计系统
+2026-11-15,2,sherlock-project/sherlock,12401,111878,Python,跨社交网络按用户名搜索社交媒体账号
+2026-11-15,3,milind-soni/OpenMausBot,6413,22872,TypeScript,开源Grok Bot替代方案，配备机器人可使用的虚拟机
+2026-11-15,4,anthropics/skills,6220,194693,Python,客服代表技能的公共存储库
+2026-11-15,5,google/elephant-goldfish-model,5539,19269,Python,用于使用代理设计和评审软件的开源插件
+2026-11-15,6,vercel-labs/agent-browser,4601,51286,Rust,适用于 AI 代理的浏览器自动化 CLI
+2026-11-15,7,ZhuLinsen/daily_stock_analysis,4526,72289,Python,LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。由大语言模型驱动的多市场股票分析系统，具备多源市场数据、实时新闻、决策仪表板、自动通知和免费定时运行功能。
+2026-11-15,8,addyosmani/agent-skills,3670,117631,JavaScript,适用于 AI 编码代理的生产级工程技能。
+2026-11-15,9,google-deepmind/mujoco,1859,17998,C++,带接触的多关节动力学。通用物理模拟器。
+2026-11-15,10,anthropics/claude-quickstarts,1794,21002,Python,一系列旨在帮助开发者使用Claude API快速开始构建可部署应用程序的项目
 2026-11-08,1,pingdotgg/t3code,17100,51430,TypeScript,
 2026-11-08,2,mattpocock/skills,9664,317845,Shell,真正工程师的技能。直接来自我的.agents目录。
 2026-11-08,3,D4Vinci/Scrapling,8712,99394,Python,🕷️ 最好的Web抓取框架，可处理从单个请求到全面爬网的所有内容！不要害羞，在这里加入： https://discord.gg/EMgGbDceNQ并按照这里获取每日提示和技巧： https://x.com/Scrapling_dev
